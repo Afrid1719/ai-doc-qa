@@ -1,0 +1,26 @@
+[project]
+name = "ai-doc-qa"
+version = "0.1.0"
+description = "AI Doc QnA"
+readme = "README.md"
+authors = [
+    { name = "Syed Afrid Ali", email = "xxxx@mail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "pydantic>=2.14.4",
+    "python-dotenv>=1.2.4",
+]
+
+[project.scripts]
+ai-doc-qa = "ai_doc_qa:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.8",
+]

@@ -59,7 +59,7 @@ def test_invalid_status_raises(db_conn: sqlite3.Connection) -> None:
             output_tokens=33,
             latency_ms=2134.22,
             cost_usd=0.0,
-            status="pending",
+            status="pending",  # type: ignore
         )
 
 
